@@ -5,4 +5,4 @@ print(marks,len(marks))
 #loop in set
 
 for score in marks:
-    print(score)
+    print(score) 
